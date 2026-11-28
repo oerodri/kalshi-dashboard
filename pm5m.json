@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-28 16:09 ET",
+"actualizado": "2026-11-28 16:14 ET",
 "bots": [
 {
 "nombre": "Polymarket A",
@@ -2096,21 +2096,22 @@
 },
 {
 "nombre": "Polymarket ETH Lead",
-"balance": 524.2,
-"pnl": 24.2,
-"trades": 21,
-"winrate": 95.2,
+"balance": 525.36,
+"pnl": 25.36,
+"trades": 22,
+"winrate": 95.5,
 "perdidas_hoy": 0,
 "max_dd": 1.9,
-"abiertas": [
+"abiertas": [],
+"ultimas": [
 {
-"t": "16:05",
+"t": "11-28 16:14",
+"ep": 1795899900,
 "lado": "Down",
 "precio": 89.0,
-"acciones": 11.24
-}
-],
-"ultimas": [
+"gano": true,
+"pnl": 1.16
+},
 {
 "t": "11-27 06:35",
 "ep": 1795778700,
@@ -2182,18 +2183,10 @@
 "precio": 83.0,
 "gano": true,
 "pnl": 1.93
-},
-{
-"t": "11-21 15:47",
-"ep": 1795293600,
-"lado": "Up",
-"precio": 90.0,
-"gano": true,
-"pnl": 1.04
 }
 ],
-"pnl_hoy": 0,
-"trades_hoy": 0,
+"pnl_hoy": 1.16,
+"trades_hoy": 1,
 "equity": [
 500,
 501.04,
@@ -2216,7 +2209,8 @@
 529.89,
 519.77,
 522.13,
-524.2
+524.2,
+525.36
 ]
 },
 {
