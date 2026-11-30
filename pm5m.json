@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-30 14:34 ET",
+"actualizado": "2026-11-30 14:37 ET",
 "bots": [
 {
 "nombre": "Polymarket A",
@@ -597,21 +597,22 @@
 },
 {
 "nombre": "Polymarket C",
-"balance": 611.82,
-"pnl": 111.82,
-"trades": 501,
+"balance": 612.91,
+"pnl": 112.91,
+"trades": 502,
 "winrate": 92.8,
 "perdidas_hoy": 1,
 "max_dd": 9.0,
-"abiertas": [
-{
-"t": "14:30",
-"lado": "Up",
-"precio": 89.6,
-"acciones": 11.17
-}
-],
+"abiertas": [],
 "ultimas": [
+{
+"t": "11-30 14:36",
+"ep": 1796067000,
+"lado": "Up",
+"precio": 89.5,
+"gano": true,
+"pnl": 1.09
+},
 {
 "t": "11-30 14:20",
 "ep": 1796065800,
@@ -683,21 +684,12 @@
 "precio": 90.0,
 "gano": true,
 "pnl": 1.04
-},
-{
-"t": "11-30 06:05",
-"ep": 1796036100,
-"lado": "Up",
-"precio": 89.4,
-"gano": true,
-"pnl": 1.11
 }
 ],
-"pnl_hoy": 2.73,
-"trades_hoy": 13,
+"pnl_hoy": 3.82,
+"trades_hoy": 14,
 "equity": [
 500,
-523.54,
 524.03,
 524.74,
 525.44,
@@ -896,7 +888,8 @@
 608.68,
 609.73,
 611.0,
-611.82
+611.82,
+612.91
 ]
 },
 {
@@ -1198,21 +1191,22 @@
 },
 {
 "nombre": "Polymarket D",
-"balance": 578.65,
-"pnl": 78.65,
-"trades": 508,
+"balance": 579.74,
+"pnl": 79.74,
+"trades": 509,
 "winrate": 94.1,
 "perdidas_hoy": 1,
 "max_dd": 5.7,
-"abiertas": [
-{
-"t": "14:30",
-"lado": "Up",
-"precio": 89.6,
-"acciones": 11.17
-}
-],
+"abiertas": [],
 "ultimas": [
+{
+"t": "11-30 14:36",
+"ep": 1796067000,
+"lado": "Up",
+"precio": 89.5,
+"gano": true,
+"pnl": 1.09
+},
 {
 "t": "11-30 14:20",
 "ep": 1796065800,
@@ -1284,21 +1278,12 @@
 "precio": 91.0,
 "gano": false,
 "pnl": -10.06
-},
-{
-"t": "11-30 02:54",
-"ep": 1796024700,
-"lado": "Up",
-"precio": 91.0,
-"gano": true,
-"pnl": 0.93
 }
 ],
-"pnl_hoy": -1.54,
-"trades_hoy": 10,
+"pnl_hoy": -0.45,
+"trades_hoy": 11,
 "equity": [
 500,
-514.28,
 515.52,
 516.01,
 516.4,
@@ -1497,26 +1482,28 @@
 576.06,
 577.11,
 577.84,
-578.65
+578.65,
+579.74
 ]
 },
 {
 "nombre": "Polymarket E",
-"balance": 524.18,
-"pnl": 24.18,
-"trades": 263,
+"balance": 525.71,
+"pnl": 25.71,
+"trades": 264,
 "winrate": 92.0,
 "perdidas_hoy": 1,
 "max_dd": 10.2,
-"abiertas": [
+"abiertas": [],
+"ultimas": [
 {
-"t": "14:30",
+"t": "11-30 14:36",
+"ep": 1796067000,
 "lado": "Up",
 "precio": 86.0,
-"acciones": 11.63
-}
-],
-"ultimas": [
+"gano": true,
+"pnl": 1.53
+},
 {
 "t": "11-30 14:20",
 "ep": 1796065800,
@@ -1588,21 +1575,12 @@
 "precio": 94.0,
 "gano": true,
 "pnl": 0.6
-},
-{
-"t": "11-29 11:51",
-"ep": 1795970700,
-"lado": "Up",
-"precio": 93.0,
-"gano": true,
-"pnl": 0.7
 }
 ],
-"pnl_hoy": -3.95,
-"trades_hoy": 6,
+"pnl_hoy": -2.42,
+"trades_hoy": 7,
 "equity": [
 500,
-500.82,
 502.1,
 502.8,
 503.51,
@@ -1801,7 +1779,8 @@
 521.36,
 522.52,
 523.25,
-524.18
+524.18,
+525.71
 ]
 },
 {
