@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T09:26:19.160951-05:00",
+ "actualizado": "2026-12-07T09:36:19.376209-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -123,7 +123,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-07T09:25:55.354598-05:00"
+   "ultimo_latido": "2026-12-07T09:35:55.401932-05:00"
   },
   {
    "id": "clima_v2",
@@ -891,7 +891,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-07T09:25:55.354598-05:00"
+   "ultimo_latido": "2026-12-07T09:35:55.401932-05:00"
   },
   {
    "id": "v2_1",
@@ -1009,19 +1009,19 @@
    "id": "v4b_10usd",
    "nombre": "BTC 15 min KXBTC15M v4b balanceado 78-85, z>=0.75, min 3-10 (~$10 por trade, inicio $500)",
    "inicial": 500.0,
-   "saldo": 494.05,
-   "pnl": -5.95,
-   "trades": 342,
-   "ganadas": 283,
-   "winrate": 82.7,
+   "saldo": 495.81,
+   "pnl": -4.19,
+   "trades": 343,
+   "ganadas": 284,
+   "winrate": 82.8,
    "drawdown_max_pct": 18.32,
    "abiertas": [
     {
-     "fecha": "2026-12-07T09:20:05.216808-05:00",
-     "mercado": "KXBTC15M-26DEC070930-30",
+     "fecha": "2026-12-07T09:34:04.711196-05:00",
+     "mercado": "KXBTC15M-26DEC070945-45",
      "lado": "DOWN",
-     "precio": 0.83,
-     "contratos": 11
+     "precio": 0.78,
+     "contratos": 12
     }
    ],
    "equity": [
@@ -2392,6 +2392,10 @@
     {
      "t": "2026-12-07T06:35:03.594697-05:00",
      "v": 494.05
+    },
+    {
+     "t": "2026-12-07T09:20:05.216808-05:00",
+     "v": 495.81
     }
    ],
    "operaciones": [
@@ -6156,10 +6160,21 @@
      "gano": false,
      "pnl": -9.97,
      "saldo": 494.05
+    },
+    {
+     "fecha": "2026-12-07T09:20:05.216808-05:00",
+     "mercado": "KXBTC15M-26DEC070930-30",
+     "lado": "DOWN",
+     "precio": 0.83,
+     "contratos": 11,
+     "resultado": "no",
+     "gano": true,
+     "pnl": 1.76,
+     "saldo": 495.81
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-07T09:26:18.613392-05:00"
+   "ultimo_latido": "2026-12-07T09:36:19.124568-05:00"
   }
  ]
 }
