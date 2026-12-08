@@ -1,6 +1,6 @@
 {
- "generated": 1796720823.6313066,
- "generated_et": "2026-12-08 04:07:04 ET",
+ "generated": 1796721161.4517367,
+ "generated_et": "2026-12-08 04:13:49 ET",
  "mode": "real",
  "config": {
   "size_usd": 5,
@@ -8,12 +8,8 @@
   "min_prob": 0.6,
   "max_entry_price": 0.9
  },
- "balance": {
-  "current": 0.00163,
-  "buying_power": 0.00163,
-  "in_positions": 0
- },
- "balance_err": null,
+ "balance": null,
+ "balance_err": "APIConnectionError",
  "balance_hist": [
   [
    1793644189,
