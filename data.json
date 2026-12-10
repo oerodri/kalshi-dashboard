@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T01:13:41.201944-05:00",
+ "actualizado": "2026-12-10T01:23:41.326692-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -123,7 +123,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-10T01:13:16.362958-05:00"
+   "ultimo_latido": "2026-12-10T01:23:16.532992-05:00"
   },
   {
    "id": "clima_v2",
@@ -944,7 +944,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-10T01:13:16.362958-05:00"
+   "ultimo_latido": "2026-12-10T01:23:16.532992-05:00"
   },
   {
    "id": "v2_1",
@@ -1062,19 +1062,19 @@
    "id": "v4b_10usd",
    "nombre": "BTC 15 min KXBTC15M v4b balanceado 78-85, z>=0.75, min 3-10 (~$10 por trade, inicio $500)",
    "inicial": 500.0,
-   "saldo": 479.94,
-   "pnl": -20.06,
-   "trades": 364,
-   "ganadas": 300,
-   "winrate": 82.4,
+   "saldo": 481.49,
+   "pnl": -18.51,
+   "trades": 365,
+   "ganadas": 301,
+   "winrate": 82.5,
    "drawdown_max_pct": 18.32,
    "abiertas": [
     {
-     "fecha": "2026-12-10T01:03:03.615346-05:00",
-     "mercado": "KXBTC15M-26DEC100115-15",
+     "fecha": "2026-12-10T01:18:04.254744-05:00",
+     "mercado": "KXBTC15M-26DEC100130-30",
      "lado": "UP",
-     "precio": 0.85,
-     "contratos": 11
+     "precio": 0.8,
+     "contratos": 12
     }
    ],
    "equity": [
@@ -2533,6 +2533,10 @@
     {
      "t": "2026-12-09T12:33:04.800674-05:00",
      "v": 479.94
+    },
+    {
+     "t": "2026-12-10T01:03:03.615346-05:00",
+     "v": 481.49
     }
    ],
    "operaciones": [
@@ -6539,10 +6543,21 @@
      "gano": false,
      "pnl": -9.62,
      "saldo": 479.94
+    },
+    {
+     "fecha": "2026-12-10T01:03:03.615346-05:00",
+     "mercado": "KXBTC15M-26DEC100115-15",
+     "lado": "UP",
+     "precio": 0.85,
+     "contratos": 11,
+     "resultado": "yes",
+     "gano": true,
+     "pnl": 1.55,
+     "saldo": 481.49
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-10T01:13:40.204461-05:00"
+   "ultimo_latido": "2026-12-10T01:23:40.987242-05:00"
   }
  ]
 }
