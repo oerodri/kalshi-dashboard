@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T08:08:31.274513-05:00",
+ "actualizado": "2026-12-18T08:18:32.817133-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -123,33 +123,19 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-18T08:08:04.376758-05:00"
+   "ultimo_latido": "2026-12-18T08:18:04.750187-05:00"
   },
   {
    "id": "clima_v2",
    "nombre": "Clima v2 (NO 85–95¢, modelo >90%)",
    "inicial": 500.0,
-   "saldo": 478.65,
-   "pnl": -21.35,
-   "trades": 61,
-   "ganadas": 55,
-   "winrate": 90.2,
+   "saldo": 481.75,
+   "pnl": -18.25,
+   "trades": 63,
+   "ganadas": 57,
+   "winrate": 90.5,
    "drawdown_max_pct": 8.7,
    "abiertas": [
-    {
-     "fecha": "2026-12-17T03:00:10.800713+00:00",
-     "mercado": "KXHIGHMIA-26DEC17-B78.5",
-     "lado": "no",
-     "precio": 0.91,
-     "contratos": 10
-    },
-    {
-     "fecha": "2026-12-17T15:00:04.854551+00:00",
-     "mercado": "KXHIGHNY-26DEC17-B41.5",
-     "lado": "no",
-     "precio": 0.89,
-     "contratos": 22
-    },
     {
      "fecha": "2026-12-18T03:00:08.704202+00:00",
      "mercado": "KXHIGHMIA-26DEC18-T75",
@@ -402,6 +388,14 @@
     {
      "t": "2026-12-15T03:00:27.573612+00:00",
      "v": 478.65
+    },
+    {
+     "t": "2026-12-17T03:00:10.800713+00:00",
+     "v": 479.49
+    },
+    {
+     "t": "2026-12-17T15:00:04.854551+00:00",
+     "v": 481.75
     }
    ],
    "operaciones": [
@@ -1075,10 +1069,32 @@
      "gano": true,
      "pnl": 1.76,
      "saldo": 478.65
+    },
+    {
+     "fecha": "2026-12-17T03:00:10.800713+00:00",
+     "mercado": "KXHIGHMIA-26DEC17-B78.5",
+     "lado": "no",
+     "precio": 0.91,
+     "contratos": 10.0,
+     "resultado": "no",
+     "gano": true,
+     "pnl": 0.84,
+     "saldo": 479.49
+    },
+    {
+     "fecha": "2026-12-17T15:00:04.854551+00:00",
+     "mercado": "KXHIGHNY-26DEC17-B41.5",
+     "lado": "no",
+     "precio": 0.89,
+     "contratos": 22.0,
+     "resultado": "no",
+     "gano": true,
+     "pnl": 2.26,
+     "saldo": 481.75
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-18T08:08:04.376758-05:00"
+   "ultimo_latido": "2026-12-18T08:18:04.750187-05:00"
   },
   {
    "id": "v2_1",
@@ -7898,7 +7914,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-18T08:08:30.098386-05:00"
+   "ultimo_latido": "2026-12-18T08:18:31.904507-05:00"
   }
  ]
 }
