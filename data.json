@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T00:40:14.635221-05:00",
+ "actualizado": "2026-12-20T00:50:16.187981-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -131,7 +131,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-20T00:39:43.563675-05:00"
+   "ultimo_latido": "2026-12-20T00:49:43.937567-05:00"
   },
   {
    "id": "clima_v2",
@@ -1139,7 +1139,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-20T00:39:43.563675-05:00"
+   "ultimo_latido": "2026-12-20T00:49:43.937567-05:00"
   },
   {
    "id": "v2_1",
@@ -1257,21 +1257,13 @@
    "id": "v4b_10usd",
    "nombre": "BTC 15 min KXBTC15M v4b balanceado 78-85, z>=0.75, min 3-10 (~$10 por trade, inicio $500)",
    "inicial": 500.0,
-   "saldo": 456.97,
-   "pnl": -43.03,
-   "trades": 472,
-   "ganadas": 388,
+   "saldo": 459.12,
+   "pnl": -40.88,
+   "trades": 473,
+   "ganadas": 389,
    "winrate": 82.2,
    "drawdown_max_pct": 18.32,
-   "abiertas": [
-    {
-     "fecha": "2026-12-20T00:37:05.078468-05:00",
-     "mercado": "KXBTC15M-26DEC200045-45",
-     "lado": "UP",
-     "precio": 0.81,
-     "contratos": 12
-    }
-   ],
+   "abiertas": [],
    "equity": [
     {
      "t": "2026-10-31T13:05:04.337919-04:00",
@@ -3160,6 +3152,10 @@
     {
      "t": "2026-12-19T23:48:03.832794-05:00",
      "v": 456.97
+    },
+    {
+     "t": "2026-12-20T00:37:05.078468-05:00",
+     "v": 459.12
     }
    ],
    "operaciones": [
@@ -8354,10 +8350,21 @@
      "gano": false,
      "pnl": -9.97,
      "saldo": 456.97
+    },
+    {
+     "fecha": "2026-12-20T00:37:05.078468-05:00",
+     "mercado": "KXBTC15M-26DEC200045-45",
+     "lado": "UP",
+     "precio": 0.81,
+     "contratos": 12,
+     "resultado": "yes",
+     "gano": true,
+     "pnl": 2.15,
+     "saldo": 459.12
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-20T00:40:13.863158-05:00"
+   "ultimo_latido": "2026-12-20T00:50:14.764140-05:00"
   }
  ]
 }
