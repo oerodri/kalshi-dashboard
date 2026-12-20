@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-20 03:54 ET",
+"actualizado": "2026-12-20 03:59 ET",
 "bots": [
 {
 "nombre": "Polymarket A",
@@ -597,21 +597,22 @@
 },
 {
 "nombre": "Polymarket C",
-"balance": 771.44,
-"pnl": 271.44,
-"trades": 808,
+"balance": 772.97,
+"pnl": 272.97,
+"trades": 809,
 "winrate": 93.7,
 "perdidas_hoy": 0,
 "max_dd": 9.0,
-"abiertas": [
+"abiertas": [],
+"ultimas": [
 {
-"t": "03:50",
+"t": "12-20 03:58",
+"ep": 1797756600,
 "lado": "Up",
 "precio": 86.0,
-"acciones": 11.63
-}
-],
-"ultimas": [
+"gano": true,
+"pnl": 1.53
+},
 {
 "t": "12-20 03:00",
 "ep": 1797753300,
@@ -683,21 +684,12 @@
 "precio": 85.0,
 "gano": true,
 "pnl": 1.66
-},
-{
-"t": "12-19 16:41",
-"ep": 1797716100,
-"lado": "Up",
-"precio": 85.0,
-"gano": true,
-"pnl": 1.66
 }
 ],
-"pnl_hoy": 2.21,
-"trades_hoy": 2,
+"pnl_hoy": 3.74,
+"trades_hoy": 3,
 "equity": [
 500,
-655.69,
 656.39,
 657.43,
 658.25,
@@ -896,7 +888,8 @@
 768.07,
 769.23,
 770.63,
-771.44
+771.44,
+772.97
 ]
 },
 {
@@ -1198,21 +1191,29 @@
 },
 {
 "nombre": "Polymarket D",
-"balance": 713.95,
-"pnl": 213.95,
-"trades": 808,
+"balance": 714.88,
+"pnl": 214.88,
+"trades": 809,
 "winrate": 94.9,
 "perdidas_hoy": 0,
 "max_dd": 5.7,
 "abiertas": [
 {
-"t": "03:50",
-"lado": "Up",
-"precio": 91.0,
-"acciones": 10.99
+"t": "03:55",
+"lado": "Down",
+"precio": 93.0,
+"acciones": 10.75
 }
 ],
 "ultimas": [
+{
+"t": "12-20 03:58",
+"ep": 1797756600,
+"lado": "Up",
+"precio": 91.0,
+"gano": true,
+"pnl": 0.93
+},
 {
 "t": "12-20 03:00",
 "ep": 1797753300,
@@ -1284,21 +1285,12 @@
 "precio": 88.0,
 "gano": true,
 "pnl": 1.28
-},
-{
-"t": "12-19 17:14",
-"ep": 1797717900,
-"lado": "Up",
-"precio": 88.0,
-"gano": true,
-"pnl": 1.28
 }
 ],
-"pnl_hoy": 1.91,
-"trades_hoy": 2,
+"pnl_hoy": 2.84,
+"trades_hoy": 3,
 "equity": [
 500,
-632.39,
 633.43,
 634.36,
 635.52,
@@ -1497,7 +1489,8 @@
 711.0,
 712.04,
 713.2,
-713.95
+713.95,
+714.88
 ]
 },
 {
@@ -1508,7 +1501,14 @@
 "winrate": 93.8,
 "perdidas_hoy": 0,
 "max_dd": 10.2,
-"abiertas": [],
+"abiertas": [
+{
+"t": "03:55",
+"lado": "Down",
+"precio": 93.0,
+"acciones": 10.75
+}
+],
 "ultimas": [
 {
 "t": "12-19 23:00",
@@ -1805,7 +1805,14 @@
 "winrate": 91.4,
 "perdidas_hoy": 0,
 "max_dd": 7.6,
-"abiertas": [],
+"abiertas": [
+{
+"t": "03:55",
+"lado": "Down",
+"precio": 93.0,
+"acciones": 10.75
+}
+],
 "ultimas": [
 {
 "t": "12-19 21:30",
