@@ -1,21 +1,15 @@
 {
-"actualizado": "2026-12-23 10:39 ET",
+"actualizado": "2026-12-23 10:40 ET",
 "bots": [
 {
 "nombre": "Polymarket A",
-"balance": 372.64,
-"pnl": -127.36,
-"trades": 591,
+"balance": 374.85,
+"pnl": -125.15,
+"trades": 592,
 "winrate": 80.9,
 "perdidas_hoy": 0,
 "max_dd": 33.2,
 "abiertas": [
-{
-"t": "10:30",
-"lado": "Down",
-"precio": 81.0,
-"acciones": 12.35
-},
 {
 "t": "10:35",
 "lado": "Up",
@@ -24,6 +18,14 @@
 }
 ],
 "ultimas": [
+{
+"t": "12-23 10:39",
+"ep": 1798039800,
+"lado": "Down",
+"precio": 81.0,
+"gano": true,
+"pnl": 2.21
+},
 {
 "t": "12-23 07:48",
 "ep": 1798029600,
@@ -95,21 +97,12 @@
 "precio": 81.0,
 "gano": true,
 "pnl": 2.21
-},
-{
-"t": "12-21 11:06",
-"ep": 1797868800,
-"lado": "Up",
-"precio": 84.0,
-"gano": false,
-"pnl": -10.11
 }
 ],
-"pnl_hoy": 2.36,
-"trades_hoy": 1,
+"pnl_hoy": 4.57,
+"trades_hoy": 2,
 "equity": [
 500,
-414.98,
 417.05,
 419.27,
 421.33,
@@ -308,7 +301,8 @@
 378.62,
 380.41,
 370.28,
-372.64
+372.64,
+374.85
 ]
 },
 {
@@ -616,7 +610,14 @@
 "winrate": 93.5,
 "perdidas_hoy": 0,
 "max_dd": 9.0,
-"abiertas": [],
+"abiertas": [
+{
+"t": "10:35",
+"lado": "Up",
+"precio": 88.7,
+"acciones": 11.28
+}
+],
 "ultimas": [
 {
 "t": "12-23 08:41",
@@ -1204,21 +1205,29 @@
 },
 {
 "nombre": "Polymarket D",
-"balance": 718.01,
-"pnl": 218.01,
-"trades": 863,
+"balance": 718.93,
+"pnl": 218.93,
+"trades": 864,
 "winrate": 94.8,
 "perdidas_hoy": 0,
 "max_dd": 5.7,
 "abiertas": [
 {
-"t": "10:30",
-"lado": "Down",
-"precio": 91.0,
-"acciones": 10.99
+"t": "10:35",
+"lado": "Up",
+"precio": 94.0,
+"acciones": 10.64
 }
 ],
 "ultimas": [
+{
+"t": "12-23 10:39",
+"ep": 1798039800,
+"lado": "Down",
+"precio": 91.0,
+"gano": true,
+"pnl": 0.93
+},
 {
 "t": "12-23 07:04",
 "ep": 1798026900,
@@ -1290,21 +1299,12 @@
 "precio": 89.0,
 "gano": true,
 "pnl": 1.16
-},
-{
-"t": "12-22 08:44",
-"ep": 1797946500,
-"lado": "Down",
-"precio": 88.0,
-"gano": true,
-"pnl": 1.28
 }
 ],
-"pnl_hoy": 3.55,
-"trades_hoy": 5,
+"pnl_hoy": 4.48,
+"trades_hoy": 6,
 "equity": [
 500,
-668.1,
 669.26,
 670.42,
 670.81,
@@ -1503,7 +1503,8 @@
 715.76,
 716.91,
 717.62,
-718.01
+718.01,
+718.93
 ]
 },
 {
