@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T02:24:11.692793-05:00",
+ "actualizado": "2026-12-24T02:34:12.627706-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -153,7 +153,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-24T02:23:33.931415-05:00"
+   "ultimo_latido": "2026-12-24T02:33:34.525248-05:00"
   },
   {
    "id": "clima_v2",
@@ -1303,7 +1303,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-24T02:23:33.931415-05:00"
+   "ultimo_latido": "2026-12-24T02:33:34.525248-05:00"
   },
   {
    "id": "v2_1",
@@ -1421,19 +1421,19 @@
    "id": "v4b_10usd",
    "nombre": "BTC 15 min KXBTC15M v4b balanceado 78-85, z>=0.75, min 3-10 (~$10 por trade, inicio $500)",
    "inicial": 500.0,
-   "saldo": 472.45,
-   "pnl": -27.55,
-   "trades": 527,
-   "ganadas": 435,
-   "winrate": 82.5,
+   "saldo": 474.1,
+   "pnl": -25.9,
+   "trades": 528,
+   "ganadas": 436,
+   "winrate": 82.6,
    "drawdown_max_pct": 18.32,
    "abiertas": [
     {
-     "fecha": "2026-12-24T02:22:04.720643-05:00",
-     "mercado": "KXBTC15M-26DEC240230-30",
-     "lado": "UP",
-     "precio": 0.84,
-     "contratos": 11
+     "fecha": "2026-12-24T02:34:03.847317-05:00",
+     "mercado": "KXBTC15M-26DEC240245-45",
+     "lado": "DOWN",
+     "precio": 0.81,
+     "contratos": 12
     }
    ],
    "equity": [
@@ -3544,6 +3544,10 @@
     {
      "t": "2026-12-23T14:55:03.604718-05:00",
      "v": 472.45
+    },
+    {
+     "t": "2026-12-24T02:22:04.720643-05:00",
+     "v": 474.1
     }
    ],
    "operaciones": [
@@ -9343,10 +9347,21 @@
      "gano": false,
      "pnl": -9.24,
      "saldo": 472.45
+    },
+    {
+     "fecha": "2026-12-24T02:22:04.720643-05:00",
+     "mercado": "KXBTC15M-26DEC240230-30",
+     "lado": "UP",
+     "precio": 0.84,
+     "contratos": 11,
+     "resultado": "yes",
+     "gano": true,
+     "pnl": 1.65,
+     "saldo": 474.1
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-24T02:24:10.462806-05:00"
+   "ultimo_latido": "2026-12-24T02:34:12.278728-05:00"
   }
  ]
 }
