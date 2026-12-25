@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T21:55:00.430960-05:00",
+ "actualizado": "2026-12-24T22:05:00.198410-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -12,7 +12,22 @@
    "ganadas": 10,
    "winrate": 100.0,
    "drawdown_max_pct": 0,
-   "abiertas": [],
+   "abiertas": [
+    {
+     "fecha": "2026-12-25T03:00:18.214757+00:00",
+     "mercado": "KXHIGHNY-26DEC25-B53.5",
+     "lado": "no",
+     "precio": 0.93,
+     "contratos": 10
+    },
+    {
+     "fecha": "2026-12-25T03:00:18.937241+00:00",
+     "mercado": "KXHIGHMIA-26DEC25-B71.5",
+     "lado": "no",
+     "precio": 0.86,
+     "contratos": 5
+    }
+   ],
    "equity": [
     {
      "t": "2026-11-04T15:00:04.511983+00:00",
@@ -168,7 +183,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-24T21:54:17.911434-05:00"
+   "ultimo_latido": "2026-12-24T22:04:20.724271-05:00"
   },
   {
    "id": "clima_v2",
@@ -180,7 +195,29 @@
    "ganadas": 70,
    "winrate": 90.9,
    "drawdown_max_pct": 8.7,
-   "abiertas": [],
+   "abiertas": [
+    {
+     "fecha": "2026-12-25T03:00:18.214757+00:00",
+     "mercado": "KXHIGHNY-26DEC25-B53.5",
+     "lado": "no",
+     "precio": 0.93,
+     "contratos": 21
+    },
+    {
+     "fecha": "2026-12-25T03:00:18.937241+00:00",
+     "mercado": "KXHIGHMIA-26DEC25-B71.5",
+     "lado": "no",
+     "precio": 0.86,
+     "contratos": 5
+    },
+    {
+     "fecha": "2026-12-25T03:00:19.881705+00:00",
+     "mercado": "KXHIGHPHIL-26DEC25-B45.5",
+     "lado": "no",
+     "precio": 0.9,
+     "contratos": 1
+    }
+   ],
    "equity": [
     {
      "t": "2026-10-31T16:46:15.901011+00:00",
@@ -1341,7 +1378,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-24T21:54:17.911434-05:00"
+   "ultimo_latido": "2026-12-24T22:04:20.724271-05:00"
   },
   {
    "id": "v2_1",
@@ -9466,7 +9503,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-24T21:55:00.313439-05:00"
+   "ultimo_latido": "2026-12-24T22:04:58.913023-05:00"
   }
  ]
 }
