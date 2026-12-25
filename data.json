@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T04:45:16.781899-05:00",
+ "actualizado": "2026-12-25T04:55:18.431935-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -183,7 +183,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-25T04:44:45.535206-05:00"
+   "ultimo_latido": "2026-12-25T04:54:46.132737-05:00"
   },
   {
    "id": "clima_v2",
@@ -1378,7 +1378,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-25T04:44:45.535206-05:00"
+   "ultimo_latido": "2026-12-25T04:54:46.132737-05:00"
   },
   {
    "id": "v2_1",
@@ -1496,19 +1496,19 @@
    "id": "v4b_10usd",
    "nombre": "BTC 15 min KXBTC15M v4b balanceado 78-85, z>=0.75, min 3-10 (~$10 por trade, inicio $500)",
    "inicial": 500.0,
-   "saldo": 465.48,
-   "pnl": -34.52,
-   "trades": 535,
-   "ganadas": 441,
-   "winrate": 82.4,
+   "saldo": 467.03,
+   "pnl": -32.97,
+   "trades": 536,
+   "ganadas": 442,
+   "winrate": 82.5,
    "drawdown_max_pct": 18.32,
    "abiertas": [
     {
-     "fecha": "2026-12-25T04:40:05.461386-05:00",
-     "mercado": "KXBTC15M-26DEC250445-45",
-     "lado": "UP",
-     "precio": 0.85,
-     "contratos": 11
+     "fecha": "2026-12-25T04:55:04.583050-05:00",
+     "mercado": "KXBTC15M-26DEC250500-00",
+     "lado": "DOWN",
+     "precio": 0.81,
+     "contratos": 12
     }
    ],
    "equity": [
@@ -3651,6 +3651,10 @@
     {
      "t": "2026-12-25T02:07:04.035465-05:00",
      "v": 465.48
+    },
+    {
+     "t": "2026-12-25T04:40:05.461386-05:00",
+     "v": 467.03
     }
    ],
    "operaciones": [
@@ -9538,10 +9542,21 @@
      "gano": true,
      "pnl": 2.15,
      "saldo": 465.48
+    },
+    {
+     "fecha": "2026-12-25T04:40:05.461386-05:00",
+     "mercado": "KXBTC15M-26DEC250445-45",
+     "lado": "UP",
+     "precio": 0.85,
+     "contratos": 11,
+     "resultado": "yes",
+     "gano": true,
+     "pnl": 1.55,
+     "saldo": 467.03
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-25T04:45:15.405588-05:00"
+   "ultimo_latido": "2026-12-25T04:55:17.154792-05:00"
   }
  ]
 }
