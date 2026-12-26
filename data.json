@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T12:56:30.952777-05:00",
+ "actualizado": "2026-12-26T13:06:29.957663-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -12,7 +12,15 @@
    "ganadas": 12,
    "winrate": 100.0,
    "drawdown_max_pct": 0,
-   "abiertas": [],
+   "abiertas": [
+    {
+     "fecha": "2026-12-26T18:00:13.679489+00:00",
+     "mercado": "KXHIGHLAX-26DEC26-B73.5",
+     "lado": "no",
+     "precio": 0.85,
+     "contratos": 11
+    }
+   ],
    "equity": [
     {
      "t": "2026-11-04T15:00:04.511983+00:00",
@@ -198,7 +206,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-26T12:56:13.406060-05:00"
+   "ultimo_latido": "2026-12-26T13:06:14.236240-05:00"
   },
   {
    "id": "clima_v2",
@@ -224,6 +232,13 @@
      "lado": "no",
      "precio": 0.92,
      "contratos": 21
+    },
+    {
+     "fecha": "2026-12-26T18:00:13.679489+00:00",
+     "mercado": "KXHIGHLAX-26DEC26-B73.5",
+     "lado": "no",
+     "precio": 0.85,
+     "contratos": 23
     }
    ],
    "equity": [
@@ -1431,7 +1446,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-26T12:56:13.406060-05:00"
+   "ultimo_latido": "2026-12-26T13:06:14.236240-05:00"
   },
   {
    "id": "v2_1",
@@ -9781,7 +9796,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-26T12:56:28.996056-05:00"
+   "ultimo_latido": "2026-12-26T13:06:28.028442-05:00"
   }
  ]
 }
