@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T08:08:11.180055-05:00",
+ "actualizado": "2026-12-28T08:18:10.851823-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -228,26 +228,19 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-28T08:07:36.971009-05:00"
+   "ultimo_latido": "2026-12-28T08:17:37.526611-05:00"
   },
   {
    "id": "clima_v2",
    "nombre": "Clima v2 (NO 85–95¢, modelo >90%)",
    "inicial": 500.0,
-   "saldo": 500.93,
-   "pnl": 0.93,
-   "trades": 83,
-   "ganadas": 76,
-   "winrate": 91.6,
+   "saldo": 502.5,
+   "pnl": 2.5,
+   "trades": 84,
+   "ganadas": 77,
+   "winrate": 91.7,
    "drawdown_max_pct": 8.7,
    "abiertas": [
-    {
-     "fecha": "2026-12-27T03:00:11.531855+00:00",
-     "mercado": "KXHIGHMIA-26DEC27-B82.5",
-     "lado": "no",
-     "precio": 0.92,
-     "contratos": 21
-    },
     {
      "fecha": "2026-12-27T06:00:24.404614+00:00",
      "mercado": "KXHIGHLAX-26DEC27-T71",
@@ -595,6 +588,10 @@
     {
      "t": "2026-12-26T18:00:13.679489+00:00",
      "v": 500.93
+    },
+    {
+     "t": "2026-12-27T03:00:11.531855+00:00",
+     "v": 502.5
     }
    ],
    "operaciones": [
@@ -1510,10 +1507,21 @@
      "gano": true,
      "pnl": 3.24,
      "saldo": 500.93
+    },
+    {
+     "fecha": "2026-12-27T03:00:11.531855+00:00",
+     "mercado": "KXHIGHMIA-26DEC27-B82.5",
+     "lado": "no",
+     "precio": 0.92,
+     "contratos": 21.0,
+     "resultado": "no",
+     "gano": true,
+     "pnl": 1.57,
+     "saldo": 502.5
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-28T08:07:36.971009-05:00"
+   "ultimo_latido": "2026-12-28T08:17:37.526611-05:00"
   },
   {
    "id": "v2_1",
@@ -10043,7 +10051,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-28T08:08:10.350751-05:00"
+   "ultimo_latido": "2026-12-28T08:18:10.456861-05:00"
   }
  ]
 }
