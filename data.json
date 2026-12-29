@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T21:38:49.479994-05:00",
+ "actualizado": "2026-12-28T21:48:49.777040-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -243,7 +243,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-28T21:38:15.012639-05:00"
+   "ultimo_latido": "2026-12-28T21:48:15.577929-05:00"
   },
   {
    "id": "clima_v2",
@@ -1558,7 +1558,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-28T21:38:15.012639-05:00"
+   "ultimo_latido": "2026-12-28T21:48:15.577929-05:00"
   },
   {
    "id": "v2_1",
@@ -1676,19 +1676,19 @@
    "id": "v4b_10usd",
    "nombre": "BTC 15 min KXBTC15M v4b balanceado 78-85, z>=0.75, min 3-10 (~$10 por trade, inicio $500)",
    "inicial": 500.0,
-   "saldo": 451.92,
-   "pnl": -48.08,
-   "trades": 569,
-   "ganadas": 468,
-   "winrate": 82.2,
+   "saldo": 454.41,
+   "pnl": -45.59,
+   "trades": 570,
+   "ganadas": 469,
+   "winrate": 82.3,
    "drawdown_max_pct": 18.86,
    "abiertas": [
     {
-     "fecha": "2026-12-28T21:36:05.269810-05:00",
-     "mercado": "KXBTC15M-26DEC282145-45",
-     "lado": "UP",
-     "precio": 0.78,
-     "contratos": 12
+     "fecha": "2026-12-28T21:48:04.154338-05:00",
+     "mercado": "KXBTC15M-26DEC282200-00",
+     "lado": "DOWN",
+     "precio": 0.83,
+     "contratos": 11
     }
    ],
    "equity": [
@@ -3967,6 +3967,10 @@
     {
      "t": "2026-12-28T21:03:04.160310-05:00",
      "v": 451.92
+    },
+    {
+     "t": "2026-12-28T21:36:05.269810-05:00",
+     "v": 454.41
     }
    ],
    "operaciones": [
@@ -10228,10 +10232,21 @@
      "gano": true,
      "pnl": 2.15,
      "saldo": 451.92
+    },
+    {
+     "fecha": "2026-12-28T21:36:05.269810-05:00",
+     "mercado": "KXBTC15M-26DEC282145-45",
+     "lado": "UP",
+     "precio": 0.78,
+     "contratos": 12,
+     "resultado": "yes",
+     "gano": true,
+     "pnl": 2.49,
+     "saldo": 454.41
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-28T21:38:48.942719-05:00"
+   "ultimo_latido": "2026-12-28T21:48:48.042206-05:00"
   }
  ]
 }
