@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T09:10:24.482900-05:00",
+ "actualizado": "2026-12-30T09:20:24.562406-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -273,27 +273,19 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-30T09:10:01.026780-05:00"
+   "ultimo_latido": "2026-12-30T09:20:01.096191-05:00"
   },
   {
    "id": "clima_v2",
    "nombre": "Clima v2 (NO 85–95¢, modelo >90%)",
    "inicial": 500.0,
-   "saldo": 483.63,
-   "pnl": -16.37,
+   "saldo": 484.8,
+   "pnl": -15.2,
    "trades": 90,
    "ganadas": 81,
    "winrate": 90.0,
    "drawdown_max_pct": 8.7,
-   "abiertas": [
-    {
-     "fecha": "2026-12-29T05:00:29.144160+00:00",
-     "mercado": "KXHIGHDEN-26DEC29-T42",
-     "lado": "no",
-     "precio": 0.94,
-     "contratos": 21
-    }
-   ],
+   "abiertas": [],
    "equity": [
     {
      "t": "2026-10-31T16:46:15.901011+00:00",
@@ -1649,7 +1641,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-30T09:10:01.026780-05:00"
+   "ultimo_latido": "2026-12-30T09:20:01.096191-05:00"
   },
   {
    "id": "v2_1",
@@ -10704,7 +10696,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-30T09:10:24.031846-05:00"
+   "ultimo_latido": "2026-12-30T09:20:24.291575-05:00"
   }
  ]
 }
