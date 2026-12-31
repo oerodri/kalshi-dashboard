@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T23:54:56.787521-05:00",
+ "actualizado": "2026-12-31T00:04:57.369127-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -273,7 +273,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-30T23:54:19.947699-05:00"
+   "ultimo_latido": "2026-12-31T00:04:20.522767-05:00"
   },
   {
    "id": "clima_v2",
@@ -285,7 +285,15 @@
    "ganadas": 81,
    "winrate": 90.0,
    "drawdown_max_pct": 8.7,
-   "abiertas": [],
+   "abiertas": [
+    {
+     "fecha": "2026-12-31T05:00:20.254058+00:00",
+     "mercado": "KXHIGHDEN-26DEC31-B63.5",
+     "lado": "no",
+     "precio": 0.95,
+     "contratos": 20
+    }
+   ],
    "equity": [
     {
      "t": "2026-10-31T16:46:15.901011+00:00",
@@ -1641,7 +1649,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-30T23:54:19.947699-05:00"
+   "ultimo_latido": "2026-12-31T00:04:20.522767-05:00"
   },
   {
    "id": "v2_1",
@@ -10696,7 +10704,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-30T23:54:55.765512-05:00"
+   "ultimo_latido": "2026-12-31T00:04:56.889289-05:00"
   }
  ]
 }
