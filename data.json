@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T09:55:26.324371-05:00",
+ "actualizado": "2026-12-31T10:05:27.198004-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -273,7 +273,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-31T09:54:56.125474-05:00"
+   "ultimo_latido": "2026-12-31T10:05:00.364100-05:00"
   },
   {
    "id": "clima_v2",
@@ -289,6 +289,13 @@
     {
      "fecha": "2026-12-31T05:00:20.254058+00:00",
      "mercado": "KXHIGHDEN-26DEC31-B63.5",
+     "lado": "no",
+     "precio": 0.95,
+     "contratos": 20
+    },
+    {
+     "fecha": "2026-12-31T15:00:26.387575+00:00",
+     "mercado": "KXHIGHNY-26DEC31-B48.5",
      "lado": "no",
      "precio": 0.95,
      "contratos": 20
@@ -1649,7 +1656,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-31T09:54:56.125474-05:00"
+   "ultimo_latido": "2026-12-31T10:05:00.364100-05:00"
   },
   {
    "id": "v2_1",
@@ -10869,7 +10876,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-31T09:55:24.542049-05:00"
+   "ultimo_latido": "2026-12-31T10:05:25.842622-05:00"
   }
  ]
 }
