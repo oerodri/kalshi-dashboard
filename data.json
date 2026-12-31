@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T06:05:12.422053-05:00",
+ "actualizado": "2026-12-31T06:15:14.106879-05:00",
  "modo": "SIMULACION (paper) - sin dinero real",
  "bots": [
   {
@@ -273,7 +273,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-31T06:04:57.207911-05:00"
+   "ultimo_latido": "2026-12-31T06:14:57.359332-05:00"
   },
   {
    "id": "clima_v2",
@@ -1649,7 +1649,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-31T06:04:57.207911-05:00"
+   "ultimo_latido": "2026-12-31T06:14:57.359332-05:00"
   },
   {
    "id": "v2_1",
@@ -1773,7 +1773,15 @@
    "ganadas": 495,
    "winrate": 82.4,
    "drawdown_max_pct": 18.86,
-   "abiertas": [],
+   "abiertas": [
+    {
+     "fecha": "2026-12-31T06:08:04.032762-05:00",
+     "mercado": "KXBTC15M-26DEC310615-15",
+     "lado": "UP",
+     "precio": 0.82,
+     "contratos": 12
+    }
+   ],
    "equity": [
     {
      "t": "2026-10-31T13:05:04.337919-04:00",
@@ -10794,7 +10802,7 @@
     }
    ],
    "activo": true,
-   "ultimo_latido": "2026-12-31T06:05:12.097450-05:00"
+   "ultimo_latido": "2026-12-31T06:15:13.875798-05:00"
   }
  ]
 }
