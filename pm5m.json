@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-31 15:00 ET",
+"actualizado": "2026-12-31 15:05 ET",
 "bots": [
 {
 "nombre": "Polymarket A",
@@ -597,21 +597,29 @@
 },
 {
 "nombre": "Polymarket C",
-"balance": 737.73,
-"pnl": 237.73,
-"trades": 989,
+"balance": 738.89,
+"pnl": 238.89,
+"trades": 990,
 "winrate": 92.7,
 "perdidas_hoy": 2,
 "max_dd": 9.0,
 "abiertas": [
 {
-"t": "14:55",
+"t": "15:00",
 "lado": "Down",
-"precio": 89.0,
-"acciones": 11.24
+"precio": 92.0,
+"acciones": 10.87
 }
 ],
 "ultimas": [
+{
+"t": "12-31 15:05",
+"ep": 1798746900,
+"lado": "Down",
+"precio": 89.0,
+"gano": true,
+"pnl": 1.16
+},
 {
 "t": "12-31 14:55",
 "ep": 1798746600,
@@ -683,21 +691,12 @@
 "precio": 93.0,
 "gano": true,
 "pnl": 0.7
-},
-{
-"t": "12-31 02:47",
-"ep": 1798702800,
-"lado": "Up",
-"precio": 93.7,
-"gano": true,
-"pnl": 0.63
 }
 ],
-"pnl_hoy": -12.52,
-"trades_hoy": 11,
+"pnl_hoy": -11.36,
+"trades_hoy": 12,
 "equity": [
 500,
-761.47,
 762.88,
 763.47,
 764.63,
@@ -896,7 +895,8 @@
 734.72,
 735.76,
 736.57,
-737.73
+737.73,
+738.89
 ]
 },
 {
@@ -1204,7 +1204,14 @@
 "winrate": 94.1,
 "perdidas_hoy": 2,
 "max_dd": 9.0,
-"abiertas": [],
+"abiertas": [
+{
+"t": "15:00",
+"lado": "Down",
+"precio": 90.0,
+"acciones": 11.11
+}
+],
 "ultimas": [
 {
 "t": "12-31 14:55",
