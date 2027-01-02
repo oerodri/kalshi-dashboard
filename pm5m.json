@@ -1,23 +1,24 @@
 {
-"actualizado": "2027-01-02 01:56 ET",
+"actualizado": "2027-01-02 02:00 ET",
 "bots": [
 {
 "nombre": "Polymarket A",
-"balance": 342.84,
-"pnl": -157.16,
-"trades": 686,
+"balance": 345.2,
+"pnl": -154.8,
+"trades": 687,
 "winrate": 80.8,
 "perdidas_hoy": 0,
 "max_dd": 40.6,
-"abiertas": [
+"abiertas": [],
+"ultimas": [
 {
-"t": "01:50",
+"t": "01-02 02:00",
+"ep": 1798872600,
 "lado": "Down",
 "precio": 80.0,
-"acciones": 12.5
-}
-],
-"ultimas": [
+"gano": true,
+"pnl": 2.36
+},
 {
 "t": "01-02 01:01",
 "ep": 1798869300,
@@ -89,21 +90,12 @@
 "precio": 81.0,
 "gano": true,
 "pnl": 2.21
-},
-{
-"t": "01-01 08:25",
-"ep": 1798809300,
-"lado": "Up",
-"precio": 80.0,
-"gano": false,
-"pnl": -10.14
 }
 ],
-"pnl_hoy": 2.07,
-"trades_hoy": 1,
+"pnl_hoy": 4.43,
+"trades_hoy": 2,
 "equity": [
 500,
-385.42,
 387.35,
 389.71,
 391.64,
@@ -302,7 +294,8 @@
 336.62,
 338.41,
 340.77,
-342.84
+342.84,
+345.2
 ]
 },
 {
